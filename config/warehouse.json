@@ -1,6 +1,7 @@
 
 {
   "warehouse_id": "WH01",
+  "config_version": "WH01-1.0",
   "warehouse_name": "Simulated Warehouse",
 
   "uavs": [

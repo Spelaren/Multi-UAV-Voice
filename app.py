@@ -1329,7 +1329,7 @@ class SLMApp:
                     fg=RED
                 )
 
-                self.send_button.configure(state="normal")
+                self.send_button.configure(state="disabled")
                 self.start_button.configure(state="normal")
 
                 self.log("Clarification limit reached: 2 / 2")
