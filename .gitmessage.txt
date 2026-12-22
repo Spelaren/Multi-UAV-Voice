@@ -1,17 +1,39 @@
-# Format: type(scope): short description
-# Types: feat, fix, refactor, test, docs, chore
-# Scopes: asr, audio, slm, clarification,
-# validation, config, core
-# Example: fix(clarification): handle unclear voice commands
+Format: type(scope): short description
 #
-# For small changes, write only the subject line above.
-# For significant changes, optionally add:
+Types: feat, fix, refactor, test, docs, chore
+Scopes: asr, audio, slm, clarification,
+validation, config, core
 #
-# Changes:
-# - What was changed?
+Example: fix(validation): reject invalid warehouse configuration
 #
-# Reason:
-# - Why was this necessary?
+For controlled software changes, complete the applicable
+sections below. Remove the leading comment markers when
+writing the commit message.
 #
-# Testing:
-# - How was it tested? If not tested, state that.
+Changes:
+Describe what was changed.
+#
+Reason:
+Explain why the change was necessary.
+#
+Affected Configuration Items:
+Identify the affected CI IDs, files or artifacts.
+#
+Change Request:
+Reference the associated Change Request ID, if applicable.
+#
+Requirements and Safety Impact:
+Reference affected requirement IDs, if applicable.
+Identify any relevant safety impact.
+#
+Review and Approval:
+Reference the relevant review and approval record,
+pull request or documented decision, if applicable.
+#
+Testing and Verification:
+Describe how the change was tested or verified.
+Reference relevant test cases or verification evidence.
+If not tested, state the reason and any pending verification.
+#
+Do not claim approval or successful verification without
+supporting evidence.
