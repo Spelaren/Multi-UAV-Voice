@@ -1,39 +1,39 @@
-Format: type(scope): short description
+# Format: type(scope): short description
 #
-Types: feat, fix, refactor, test, docs, chore
-Scopes: asr, audio, slm, clarification,
-validation, config, core
+# Types: feat, fix, refactor, test, docs, chore
+# Scopes: asr, audio, slm, clarification,
+# validation, config, core
 #
-Example: fix(validation): reject invalid warehouse configuration
+# Example: fix(validation): reject invalid warehouse configuration
 #
-For controlled software changes, complete the applicable
-sections below. Remove the leading comment markers when
-writing the commit message.
+# For controlled software changes, complete the applicable
+# sections below. Remove the leading comment markers when
+# writing the commit message.
 #
-Changes:
-Describe what was changed.
+# Changes:
+# - Describe what was changed.
 #
-Reason:
-Explain why the change was necessary.
+# Reason:
+# - Explain why the change was necessary.
 #
-Affected Configuration Items:
-Identify the affected CI IDs, files or artifacts.
+# Affected Configuration Items:
+# - Identify the affected CI IDs, files or artifacts.
 #
-Change Request:
-Reference the associated Change Request ID, if applicable.
+# Change Request:
+# - Reference the associated Change Request ID, if applicable.
 #
-Requirements and Safety Impact:
-Reference affected requirement IDs, if applicable.
-Identify any relevant safety impact.
+# Requirements and Safety Impact:
+# - Reference affected requirement IDs, if applicable.
+# - Identify any relevant safety impact.
 #
-Review and Approval:
-Reference the relevant review and approval record,
-pull request or documented decision, if applicable.
+# Review and Approval:
+# - Reference the relevant review and approval record,
+#   pull request or documented decision, if applicable.
 #
-Testing and Verification:
-Describe how the change was tested or verified.
-Reference relevant test cases or verification evidence.
-If not tested, state the reason and any pending verification.
+# Testing and Verification:
+# - Describe how the change was tested or verified.
+# - Reference relevant test cases or verification evidence.
+# - If not tested, state the reason and any pending verification.
 #
-Do not claim approval or successful verification without
-supporting evidence.
+# Do not claim approval or successful verification without
+# supporting evidence
